@@ -12,30 +12,30 @@
 
 ---
 
-## 📋 Overview
+## Overview
 
 NSE Trend Tracker is a web-based dashboard that analyzes the Nairobi Securities Exchange (NSE) using:
-- 📊 **Real-time stock price scraping** from NSE website
-- 🔍 **Google Trends analysis** for search interest in stocks
-- 📰 **News sentiment analysis** from Kenyan business media
-- 📈 **Interactive visualizations** with trend scores
+- **Real-time stock price scraping** from NSE website
+- **Google Trends analysis** for search interest in stocks
+- **News sentiment analysis** from Kenyan business media
+- **Interactive visualizations** with trend scores
 
 Perfect for Kenyan investors who want data-driven insights on NSE stocks.
 
 ---
 
-## ✨ Features
+## Features
 
-- 🎯 **Top Trending Stocks** - Ranked by price movement, search interest, and volume
-- 📊 **Market Sentiment Dashboard** - Overall market mood from news analysis
-- 🔍 **Individual Stock Analysis** - Detailed view with Google Trends correlation
-- 📰 **Latest Business News** - Aggregated from top Kenyan sources
-- 📈 **Historical Tracking** - Track trends over time
-- 💾 **Data Export** - Download data as CSV
+- **Top Trending Stocks** - Ranked by price movement, search interest, and volume
+- **Market Sentiment Dashboard** - Overall market mood from news analysis
+- **Individual Stock Analysis** - Detailed view with Google Trends correlation
+- **Latest Business News** - Aggregated from top Kenyan sources
+- **Historical Tracking** - Track trends over time
+- **Data Export** - Download data as CSV
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Installation
 ```bash
@@ -64,7 +64,7 @@ Visit `http://localhost:8501` in your browser.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 ```
 NSETrendTracker/
 ├── data/              # Scraped data (not tracked)
@@ -81,7 +81,7 @@ NSETrendTracker/
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Web Scraping:** BeautifulSoup4, Requests
 - **Data Processing:** Pandas, NumPy
@@ -92,7 +92,7 @@ NSETrendTracker/
 
 ---
 
-## 📊 Data Sources
+## Data Sources
 
 1. **NSE Stock Prices** - Scraped from nse.co.ke
 2. **Google Trends** - Search interest for stock names in Kenya
@@ -103,7 +103,7 @@ NSETrendTracker/
 
 ---
 
-## 🎓 MSCFE Skills Demonstrated
+## MSCFE Skills Demonstrated
 
 - **M4: Alternative Data** - Google Trends, news sentiment, web scraping
 - **M5: News Data & Sentiment Analysis** - TextBlob sentiment, TF-IDF
@@ -112,7 +112,7 @@ NSETrendTracker/
 
 ---
 
-## 💰 Business Model
+## Business Model
 
 ### Target Audience
 - Kenyan retail investors
@@ -144,7 +144,7 @@ NSETrendTracker/
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Peterson Mutegi**  
 MSCFE Student | Financial Engineering & Data Analytics
@@ -154,13 +154,13 @@ MSCFE Student | Financial Engineering & Data Analytics
 
 ---
 
-## 📄 License
+## License
 
 MIT License - Feel free to use for learning and commercial purposes.
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This tool is for informational and educational purposes only. It does not constitute financial advice. Always do your own research and consult with a qualified financial advisor before making investment decisions.
 
@@ -170,6 +170,5 @@ This tool is for informational and educational purposes only. It does not consti
 
 **Built with ❤️ for Kenyan Investors**
 
-⭐ Star this repo if you find it useful!
 
 </div>
